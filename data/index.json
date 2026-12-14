@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-13T05:00:58+00:00",
+  "generated_at": "2026-12-14T05:01:24+00:00",
   "sites": [
     {
       "name": "Wilberfoss",
       "slug": "wilberfoss",
       "postcode": "YO41 5YZ",
       "admin_district": "East Riding of Yorkshire",
-      "last_updated": "2026-12-13T05:00:22+00:00",
+      "last_updated": "2026-12-14T05:00:19+00:00",
       "status": "partial",
       "errors": [
         "no Environment Agency rainfall station within 15.0km (EA covers England & Wales only)"
       ],
-      "gdd_season_total": 1866.3,
+      "gdd_season_total": 1870.3,
       "dollar_spot_risk_pct": null,
-      "top_severity": "warning"
+      "top_severity": "serious"
     },
     {
       "name": "Hougham",
       "slug": "hougham",
       "postcode": "NG32 2JD",
       "admin_district": "South Kesteven",
-      "last_updated": "2026-12-13T05:00:58+00:00",
+      "last_updated": "2026-12-14T05:01:24+00:00",
       "status": "ok",
       "errors": [],
-      "gdd_season_total": 2151.0,
+      "gdd_season_total": 2155.4,
       "dollar_spot_risk_pct": null,
-      "top_severity": "warning"
+      "top_severity": "serious"
     }
   ]
 }
