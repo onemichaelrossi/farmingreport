@@ -6995,5 +6995,32 @@
     "microdochium_rain_5d_mm": 10.6,
     "soil_moisture_0_1cm": 0.377,
     "top_severity": "serious"
+  },
+  {
+    "date": "2026-12-24",
+    "temp_max_c": 12.5,
+    "temp_min_c": 9.0,
+    "precip_mm": 0.1,
+    "et0_mm": 0.73,
+    "mean_rh_pct": 83.2,
+    "mean_temp_c": 11.43,
+    "leaf_wetness_pct": 54,
+    "wind_speed_max_kmh": 32.0,
+    "uv_index_max": 0.0,
+    "is_forecast": false,
+    "gdd_day": 4.75,
+    "gdd_cumulative": 1958.1,
+    "mean_temp_est_c": 11.43,
+    "growth_potential_pct": 29.7,
+    "dollar_spot_risk_pct": null,
+    "dollar_spot_status": "model inactive (5-day mean temp outside 10-35C range)",
+    "dollar_spot_mean_rh_5d": 87.4,
+    "dollar_spot_mean_temp_5d_c": 6.4,
+    "microdochium_risk_score": 2,
+    "microdochium_status": "ok",
+    "microdochium_mean_temp_5d_c": 6.4,
+    "microdochium_rain_5d_mm": 3.9,
+    "soil_moisture_0_1cm": 0.379,
+    "top_severity": "warning"
   }
 ]
